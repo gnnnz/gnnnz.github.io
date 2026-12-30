@@ -4,8 +4,19 @@ title: Gonzalo T. Alonso
 author: 
   name: Gonzalo T.Alonso
   email: galonsotorres@hotmail.com
-description: Compositor y artista sonoro radicado en la CDMX
+description: Compositor y artista sonoro | Jefatura del laboratorio de experimentación sonora CMM CENART
 
 #Build Settings
 remote_theme: jekyll/minima
+minima:
+  skin: dark
+  nav_pages: 
+  - about.md
+  social_links: 
+  - title: Gonzalo T. Alonso IG
+    icon:  instagram
+    url: "https://www.instagram.com/gonzoponzo1991/"
+  - title: LabExSon GitHub
+    icon: github
+    url: "https://github.com/Laboratorio-de-audio-del-CMM"
 
