@@ -7,4 +7,5 @@ author:
 description: Compositor y artista sonoro radicado en la CDMX
 
 #Build Settings
-theme: jekyll-theme-minimal
+remote_theme: jekyll/minima
+
