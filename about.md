@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+nav: About
 ---
 
 Some Markdown content describing your site.
