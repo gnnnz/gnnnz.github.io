@@ -12,6 +12,7 @@ minima:
   skin: dark
   nav_pages: 
   - about.md
+  - m_escrita.md
   - m_electro.md
   social_links: 
   - title: Gonzalo T. Alonso IG
