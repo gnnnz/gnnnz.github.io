@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Música escrita | Writen music
+title: Música escrita | Writen works
 nav: Escrito
 ---
 
@@ -55,12 +55,18 @@ Estreno en el encuentro de música nueva **Difracciones** [2022](https://www.ibe
 
 [Esuchar grabación](https://soundcloud.com/gonzo-que-te-importa/muscular)
 
-MicroMacro, para flauta.
-Obra realizada para Teresa Díaz de Cossío en el Laboratorio para la creación de partituras gráficas,TRAMAS.
-2021. https://www.youtube.com/watch?v=gFqa71jOcPo
+# *Orbital*
+> 2022 | para cuarteto de cuerda.
 
-Orbital, para cuarteto de cuerda.
 Obra realizada para el Jack Quartet en el marco del festival New Music on the Point. 
-2022. https://soundcloud.com/gonzo-que-te-importa/orbitals
+
+[Escucha grabación](https://soundcloud.com/gonzo-que-te-importa/orbitals)
+
+# *MicroMacro*
+>2021 | para flauta
+
+Obra realizada para Teresa Díaz de Cossío en el Laboratorio para la creación de partituras gráficas,TRAMAS.
+
+[Ver video](https://www.youtube.com/watch?v=gFqa71jOcPo)
 
 

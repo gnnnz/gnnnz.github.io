@@ -2,4 +2,6 @@
 layout: home 
 ---
 
-Welcome to my new blog!
+![gnzgnzgnz]({{"/images/Gonzo3.jpeg"}})
+
+Pagina personal de Gonzalo T. Alonso Torres
